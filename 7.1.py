@@ -1,8 +1,6 @@
 import requests
 import keyboard
 
-API_KEY = "ba280e78305799afaa7c8144cdf81b97"
-
 while True:
     city = input("Введите название города: ")
 

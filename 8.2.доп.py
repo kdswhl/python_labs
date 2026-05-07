@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
 
-fly_img = cv2.imread("C:\\Users\\darad\\Downloads\\fly64.png", cv2.IMREAD_UNCHANGED)
+fly_img = cv2.imread("fly64.png", cv2.IMREAD_UNCHANGED)
 
 if fly_img is not None:
     fly_img = cv2.resize(fly_img, (64, 64))

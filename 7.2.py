@@ -1,7 +1,5 @@
 
 import requests
-API_KEY = "f1ad55d351858304742119ca40cdb56c359ec39b3a92ec28ac6a58d653e96fad"
-
 def get_disasters_by_country(country_code="USA", limit=3):
     url = "https://api.ambeedata.com/disasters/latest/by-country-code?countryCode=IND&limit=1&page=1"
 

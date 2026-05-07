@@ -1,6 +1,6 @@
 import cv2
 
-img = cv2.imread("C:\\Users\\darad\\Downloads\\variant-3.jpeg")
+img = cv2.imread("variant-3.jpeg")
 
 if img is not None:
     hsv_img = cv2.resize(cv2.cvtColor(img, cv2.COLOR_BGR2HSV), (600, 400))
